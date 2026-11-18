@@ -6,8 +6,8 @@
 	<string>com.example.kanata-hotplug</string>
 	<key>ProgramArguments</key>
 	<array>
-		<string>/usr/local/libexec/kanata-hotplug.sh</string>
-		<string>/Users/bytedance/.config/kanata/gallium.kbd</string>
+		<string>/usr/local/libexec/kanata-hotplug</string>
+		<string>__HOME__/.config/kanata/gallium.kbd</string>
 	</array>
 	<key>KeepAlive</key>
 	<true/>

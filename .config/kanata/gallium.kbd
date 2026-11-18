@@ -16,7 +16,7 @@
     /dev/input/by-id/usb-ASUSTek_ROG_SPEEDNOVA_8K_RECEIVER_063AE3BE23D44BDC-event-kbd
     /dev/input/by-id/usb-ASUSTek_ROG_SPEEDNOVA_8K_RECEIVER_E20AE6FB53FA308A-event-kbd
   )
-  ;; macOS registers only the names connected at startup; macos/kanata-hotplug.sh restarts
+  ;; macOS registers only the names connected at startup; macos/kanata-hotplug.swift restarts
   ;; kanata when a listed keyboard appears later.
   macos-dev-names-include (
     "Apple Internal Keyboard / Trackpad"
