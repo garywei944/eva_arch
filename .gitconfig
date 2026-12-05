@@ -16,7 +16,7 @@
 
 # Git commands
 [commit]
-	gpgsign = false
+	gpgsign = true
 [diff]
 	colorMoved = default
 [fetch]
