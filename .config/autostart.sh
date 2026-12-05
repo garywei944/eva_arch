@@ -60,8 +60,8 @@ if [ "$SESSION" = "awesome" ]; then
 
   run waw
 
-  run_once picom -- picom -b
-  run_once albert -- albert
+  # run_once picom -- picom -b
+  # run_once albert -- albert
 fi
 
 # Daemons / services
