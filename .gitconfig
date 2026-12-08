@@ -1,7 +1,7 @@
 [user]
 	name = garywei944
 	email = 33930674+garywei944@users.noreply.github.com
-	signingkey = 5C3F438106CEB92685722EC49CB746AA84259A7A
+	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIDDjaaGYLPEpXsxiMgETsMT2IrKxMMLNVlU96P4mvx/
 [includeIf "gitdir:~/byted/"]
 	path = ~/.byted.gitconfig
 [core]
@@ -32,4 +32,8 @@
 [delta]
 	navigate = true
 [gpg]
-	program = gpg
+	format = ssh
+
+# Machine-specific overrides (e.g. gpg.ssh.program); untracked, optional
+[include]
+	path = ~/.gitconfig.local
